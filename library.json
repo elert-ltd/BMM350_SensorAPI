@@ -1,0 +1,14 @@
+{
+    "name": "BMM350_SensorAPI",
+    "version": "1.4.0",
+    "description": "Bosch BMM350 Magnetometer Sensor API",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/elert-ltd/BMM350_SensorAPI.git"
+    },
+    "license": "BSD-3-Clause",
+    "build": {
+        "srcFilter": ["+<*.c>"],
+        "flags": "-Wno-unused-parameter"
+    }
+}
